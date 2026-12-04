@@ -1,0 +1,22 @@
+# Duplicate heavy raw CSVs (using lightweight .parquet versions instead)
+data/raw/past_rates.csv
+data/raw/listings.csv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and environment variables
+.env
+.venv/
+venv/
+env/
+
+# OS and IDE generated files
+.DS_Store
+Thumbs.db
+.vscode/
